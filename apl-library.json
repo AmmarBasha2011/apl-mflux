@@ -1,0 +1,20 @@
+{
+  "name": "mflux",
+  "package": "mflux",
+  "version": "1.0.0",
+  "title": "مكتبة mflux للغة APL",
+  "description": "مكتبة mflux للغة APL. كلمات عربية للغة APL تلف حزمة mflux.",
+  "entry": "mflux_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mflux"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mflux"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mflux"
+}
